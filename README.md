@@ -6,7 +6,14 @@ LoadLoop is a small load test engine for .NET. A fixed number of workers do your
 - The duration of an iteration is only the time of the `Execute` step.
 - All workers start the measurement at the same moment. This moment is after each worker completes the set-up and the warm-up.
 - The result contains one record for each iteration. It also contains a summary with throughput and duration statistics.
-- LoadLoop has no dependencies. Its targets are .NET 10 and .NET 11.
+- LoadLoop has no dependencies.
+
+## Install [![NuGet](https://img.shields.io/nuget/v/LoadLoop.svg?style=flat)](https://www.nuget.org/packages/LoadLoop/)
+Add to a project via NuGet:
+1. Right click on a project and click 'Manage NuGet Packages'.
+2. Search for 'LoadLoop' and click 'Install'.
+
+Supported target frameworks: .NET 10.0 / 11.0.
 
 ## Example
 
