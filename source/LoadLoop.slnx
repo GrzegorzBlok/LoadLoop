@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LoadLoop.Tests/LoadLoop.Tests.csproj" />
+  <Project Path="LoadLoop/LoadLoop.csproj" />
+</Solution>

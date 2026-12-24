@@ -1,0 +1,2 @@
+# Git normalizes the line endings. The repository has LF. The working copy has the default of the platform.
+* text=auto
